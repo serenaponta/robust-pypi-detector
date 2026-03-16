@@ -3,7 +3,7 @@ guarddog==2.6.0
 joblib==1.4.2
 matplotlib==3.9.0
 matplotlib-inline==0.1.7
-nltk==3.8.1
+nltk==3.9.3
 notebook==7.2.1
 numpy==1.26.4
 pandas==2.2.2
